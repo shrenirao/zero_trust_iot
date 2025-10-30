@@ -1,0 +1,12 @@
+[
+  {
+    "device_id": "sensor_1",
+    "device_type": "temperature_sensor",
+    "owner": "lab_1"
+  },
+  {
+    "device_id": "sensor_2",
+    "device_type": "humidity_sensor",
+    "owner": "lab_1"
+  }
+]
